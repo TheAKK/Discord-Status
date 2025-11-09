@@ -35,6 +35,32 @@ export class RPC extends Client {
                     case "facebook":
                         status.push(await manager.Facebook());
                         break;
+                    case "line":
+                        status.push(await manager.line());
+                        break;
+                    case "google chrome":
+                        status.push(await manager.google () chrome ());
+                        break;
+                    case "Wechat":
+                        status.push(await manager.Wechat());
+                        break;
+                    case "Qqapp":
+                        status.push(await manager.Qqapp());
+                        break;
+                    case "Messenger":
+                        status.push(await manager.Messenger());
+                        break;
+                    case "Telegrem":
+                        status.push(await manager.Telegrem());
+                        break;
+                    case "Snapchat":
+                        status.push(await manager.Sanpchat());
+                         break;
+                                    
+                                CODE BY ESKEWELTEAM
+                                    ARMESKEWEL
+                                
+
                 }
             }
         }
